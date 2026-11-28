@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-11-28T18:58:09.411Z",
+  "type": "hidden",
+  "id": "aw-essaybar",
+  "title": "EssayBar"
+ },
+ {
+  "at": "2026-11-28T18:58:09.411Z",
+  "type": "added",
+  "id": "gh-eust-w-open-robotics-plugin",
+  "title": "open-robotics-plugin"
+ },
+ {
   "at": "2026-11-28T17:51:45.888Z",
   "type": "qc-hidden",
   "id": "gh-ankurmans-vertov-screen-recorder",
@@ -586,17 +598,5 @@
   "type": "added",
   "id": "ph-scribase-mcp-server",
   "title": "Scribase MCP Server"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-openchat",
-  "title": "OpenChat"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-superframes",
-  "title": "Superframes"
  }
 ]
