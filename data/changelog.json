@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-28T20:54:28.395Z",
+  "type": "hidden",
+  "id": "aw-thumbsnap",
+  "title": "Thumbsnap"
+ },
+ {
   "at": "2026-11-28T18:58:09.411Z",
   "type": "hidden",
   "id": "aw-essaybar",
@@ -592,11 +598,5 @@
   "type": "added",
   "id": "ph-tendor",
   "title": "Tendor"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-scribase-mcp-server",
-  "title": "Scribase MCP Server"
  }
 ]
