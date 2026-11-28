@@ -1,5 +1,53 @@
 [
  {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "qc-hidden",
+  "id": "gh-ankurmans-vertov-screen-recorder",
+  "title": "vertov-screen-recorder"
+ },
+ {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "qc-hidden",
+  "id": "ph-wender-desktop",
+  "title": "Wender Desktop"
+ },
+ {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "added",
+  "id": "ph-rankthesearch",
+  "title": "RankTheSearch"
+ },
+ {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "added",
+  "id": "ph-astrolabio",
+  "title": "Astrolabio"
+ },
+ {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "added",
+  "id": "ph-wender-desktop",
+  "title": "Wender Desktop"
+ },
+ {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "added",
+  "id": "ph-stacktrace",
+  "title": "Stacktrace"
+ },
+ {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "added",
+  "id": "ph-gutcheck",
+  "title": "gutcheck"
+ },
+ {
+  "at": "2026-11-28T17:51:45.888Z",
+  "type": "added",
+  "id": "gh-ankurmans-vertov-screen-recorder",
+  "title": "vertov-screen-recorder"
+ },
+ {
   "at": "2026-11-28T16:55:30.648Z",
   "type": "qc-hidden",
   "id": "gh-jakeschincariol-chatgpt-youtube-agent-skill",
@@ -550,53 +598,5 @@
   "type": "added",
   "id": "ph-superframes",
   "title": "Superframes"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-mime",
-  "title": "Mime"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-hold-em",
-  "title": "Hold'em"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-upsolve-harness-2-0",
-  "title": "Upsolve Harness 2.0"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-ground",
-  "title": "Ground"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-iwantmy-app",
-  "title": "iwantmy.app"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-mindyone",
-  "title": "mindyOne"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-cullman",
-  "title": "Cullman"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-flurra",
-  "title": "Flurra"
  }
 ]
