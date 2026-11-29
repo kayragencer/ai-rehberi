@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-29T09:58:11.942Z",
+  "type": "hidden",
+  "id": "gh-kymo-mcp-mcpcan",
+  "title": "mcpcan"
+ },
+ {
   "at": "2026-11-29T08:57:35.391Z",
   "type": "removed",
   "id": "gh-p-e-w-heretic",
@@ -592,11 +598,5 @@
   "type": "added",
   "id": "ph-k-stra",
   "title": "K-Stra"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-ohhai",
-  "title": "Ohhai"
  }
 ]
