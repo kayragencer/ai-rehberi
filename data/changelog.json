@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-11-29T18:58:49.086Z",
+  "type": "hidden",
+  "id": "gh-observedobserver-chatgpt-i18n",
+  "title": "chatgpt-i18n"
+ },
+ {
+  "at": "2026-11-29T18:58:49.086Z",
+  "type": "hidden",
+  "id": "aw-ask-command",
+  "title": "Ask Command"
+ },
+ {
   "at": "2026-11-29T16:55:10.557Z",
   "type": "removed",
   "id": "gh-onestardao-wfgy",
@@ -586,17 +598,5 @@
   "type": "added",
   "id": "ph-prates",
   "title": "Prates"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-openeight",
-  "title": "OpenEight"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-deskmagic",
-  "title": "DeskMagic"
  }
 ]
