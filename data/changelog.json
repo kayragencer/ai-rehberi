@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-29T10:57:07.109Z",
+  "type": "hidden",
+  "id": "gh-bentoml-openllm",
+  "title": "OpenLLM"
+ },
+ {
   "at": "2026-11-29T09:58:11.942Z",
   "type": "hidden",
   "id": "gh-kymo-mcp-mcpcan",
@@ -592,11 +598,5 @@
   "type": "added",
   "id": "ph-antipode",
   "title": "Antipode"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-k-stra",
-  "title": "K-Stra"
  }
 ]
