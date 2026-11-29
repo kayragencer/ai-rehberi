@@ -1,5 +1,131 @@
 [
  {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-closedthroughlobby-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-coatpathvalve-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-cockatricedeputy-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-celestialassembly-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-clawdukesmelter-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-circlechandlersack-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-ceilingbuffalopray64-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-classhalberdier-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-chromeseamanpatch60-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-calmsagetrolley-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-cascadepidetach-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-codestalkerform-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-coatflamevice-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-caretakerrhythm-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-breezefutrap-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-breezesamuraiplay-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-bridgeshuconform-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-borderorioleprime-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-buntingbreed-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-boltregenerate-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T22:54:59.019Z",
+  "type": "removed",
+  "id": "gh-brinkmousecastle-ai-manus",
+  "title": "ai--manus"
+ },
+ {
   "at": "2026-11-29T21:54:34.614Z",
   "type": "removed",
   "id": "gh-routeinferno-shamus-osint-ai-agent",
@@ -472,131 +598,5 @@
   "type": "qc-hidden",
   "id": "ph-wender-desktop",
   "title": "Wender Desktop"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "added",
-  "id": "ph-rankthesearch",
-  "title": "RankTheSearch"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "added",
-  "id": "ph-astrolabio",
-  "title": "Astrolabio"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "added",
-  "id": "ph-wender-desktop",
-  "title": "Wender Desktop"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "added",
-  "id": "ph-stacktrace",
-  "title": "Stacktrace"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "added",
-  "id": "ph-gutcheck",
-  "title": "gutcheck"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "added",
-  "id": "gh-ankurmans-vertov-screen-recorder",
-  "title": "vertov-screen-recorder"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "qc-hidden",
-  "id": "gh-jakeschincariol-chatgpt-youtube-agent-skill",
-  "title": "chatgpt-youtube-agent-skill"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "qc-hidden",
-  "id": "ph-cognition-swe-2-1",
-  "title": "Cognition SWE-2.1"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "hidden",
-  "id": "aw-photorestoration",
-  "title": "Photorestoration"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "aw-magician",
-  "title": "Magician"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "aw-autoportrait",
-  "title": "Autoportrait"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-deardarling",
-  "title": "DearDarling"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-spark-ai",
-  "title": "Spark AI"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-cognition-swe-2-1",
-  "title": "Cognition SWE-2.1"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-watch-reader",
-  "title": "Watch Reader"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-remora",
-  "title": "Remora"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-microsoft-decision-1-1",
-  "title": "Microsoft-Decision-1.1"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-ploid",
-  "title": "Ploid"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-airoom",
-  "title": "airoom"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-monton",
-  "title": "Monton"
- },
- {
-  "at": "2026-11-28T16:55:30.648Z",
-  "type": "added",
-  "id": "ph-gpyou",
-  "title": "gpyou"
  }
 ]
