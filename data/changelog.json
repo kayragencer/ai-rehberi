@@ -1,5 +1,71 @@
 [
  {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-celestialdritrough-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-circumferencebeat-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-columnpheasantvoid-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-centralmistir-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-chunkzenobey-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-chancellorruffle-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-cementduckcry-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-coastorbcalm-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-cityoepurify-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-championegret-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-11-29T23:53:54.475Z",
+  "type": "removed",
+  "id": "gh-chainderrick-ai-manus",
+  "title": "ai--manus"
+ },
+ {
   "at": "2026-11-29T22:54:59.019Z",
   "type": "removed",
   "id": "gh-closedthroughlobby-ai-manus",
@@ -532,71 +598,5 @@
   "type": "removed",
   "id": "gh-alicebrown323-pro-tools-desktop",
   "title": "pro-tools-desktop"
- },
- {
-  "at": "2026-11-29T10:57:07.109Z",
-  "type": "hidden",
-  "id": "gh-bentoml-openllm",
-  "title": "OpenLLM"
- },
- {
-  "at": "2026-11-29T09:58:11.942Z",
-  "type": "hidden",
-  "id": "gh-kymo-mcp-mcpcan",
-  "title": "mcpcan"
- },
- {
-  "at": "2026-11-29T08:57:35.391Z",
-  "type": "removed",
-  "id": "gh-p-e-w-heretic",
-  "title": "heretic"
- },
- {
-  "at": "2026-11-29T04:01:45.507Z",
-  "type": "hidden",
-  "id": "gh-stanford-oval-wikichat",
-  "title": "WikiChat"
- },
- {
-  "at": "2026-11-28T22:51:14.952Z",
-  "type": "removed",
-  "id": "gh-praseesh369-youtube-ai-video-editing-system",
-  "title": "youtube-ai-video-editing-system"
- },
- {
-  "at": "2026-11-28T21:52:33.266Z",
-  "type": "added",
-  "id": "gh-codegeek04-agent-desktop-fleet",
-  "title": "agent-desktop-fleet"
- },
- {
-  "at": "2026-11-28T20:54:28.395Z",
-  "type": "hidden",
-  "id": "aw-thumbsnap",
-  "title": "Thumbsnap"
- },
- {
-  "at": "2026-11-28T18:58:09.411Z",
-  "type": "hidden",
-  "id": "aw-essaybar",
-  "title": "EssayBar"
- },
- {
-  "at": "2026-11-28T18:58:09.411Z",
-  "type": "added",
-  "id": "gh-eust-w-open-robotics-plugin",
-  "title": "open-robotics-plugin"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "qc-hidden",
-  "id": "gh-ankurmans-vertov-screen-recorder",
-  "title": "vertov-screen-recorder"
- },
- {
-  "at": "2026-11-28T17:51:45.888Z",
-  "type": "qc-hidden",
-  "id": "ph-wender-desktop",
-  "title": "Wender Desktop"
  }
 ]
