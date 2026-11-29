@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-11-29T11:54:42.927Z",
+  "type": "hidden",
+  "id": "gh-bentoml-bentoml",
+  "title": "BentoML"
+ },
+ {
+  "at": "2026-11-29T11:54:42.927Z",
+  "type": "removed",
+  "id": "gh-alicebrown323-pro-tools-desktop",
+  "title": "pro-tools-desktop"
+ },
+ {
   "at": "2026-11-29T10:57:07.109Z",
   "type": "hidden",
   "id": "gh-bentoml-openllm",
@@ -586,17 +598,5 @@
   "type": "added",
   "id": "ph-qube",
   "title": "Qube"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-coderabbit-verify",
-  "title": " CodeRabbit Verify"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-antipode",
-  "title": "Antipode"
  }
 ]
