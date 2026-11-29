@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-29T04:01:45.507Z",
+  "type": "hidden",
+  "id": "gh-stanford-oval-wikichat",
+  "title": "WikiChat"
+ },
+ {
   "at": "2026-11-28T22:51:14.952Z",
   "type": "removed",
   "id": "gh-praseesh369-youtube-ai-video-editing-system",
@@ -592,11 +598,5 @@
   "type": "added",
   "id": "ph-musicproductionai",
   "title": "MusicProductionAI"
- },
- {
-  "at": "2026-11-26T15:09:45.496Z",
-  "type": "added",
-  "id": "ph-peerband",
-  "title": "PeerBand"
  }
 ]
