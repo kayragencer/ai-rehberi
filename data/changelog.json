@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-11-30T20:09:33.418Z",
+  "type": "qc-hidden",
+  "id": "gh-wzc520pyfm-open-intelligent-ui",
+  "title": "open-intelligent-ui"
+ },
+ {
+  "at": "2026-11-30T20:09:33.418Z",
+  "type": "added",
+  "id": "gh-wzc520pyfm-open-intelligent-ui",
+  "title": "open-intelligent-ui"
+ },
+ {
   "at": "2026-11-30T18:17:37.057Z",
   "type": "qc-hidden",
   "id": "gh-foley67-cherry-studio-llm-local-ai",
@@ -585,18 +597,6 @@
   "at": "2026-11-29T22:54:59.019Z",
   "type": "removed",
   "id": "gh-buntingbreed-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-boltregenerate-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-brinkmousecastle-ai-manus",
   "title": "ai--manus"
  }
 ]
