@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-11-30T03:09:39.400Z",
+  "type": "added",
+  "id": "gh-washer46-deepseek-r1-local-fp8-x64",
+  "title": "deepseek-r1-local-fp8-x64"
+ },
+ {
+  "at": "2026-11-30T03:09:39.400Z",
+  "type": "added",
+  "id": "gh-flagstoneharvest-onetrainer-portable-x64",
+  "title": "onetrainer-portable-x64"
+ },
+ {
   "at": "2026-11-29T23:53:54.475Z",
   "type": "removed",
   "id": "gh-celestialdritrough-ai-manus",
@@ -586,17 +598,5 @@
   "type": "added",
   "id": "gh-lumtekvn-lumreels",
   "title": "lumreels"
- },
- {
-  "at": "2026-11-29T11:54:42.927Z",
-  "type": "hidden",
-  "id": "gh-bentoml-bentoml",
-  "title": "BentoML"
- },
- {
-  "at": "2026-11-29T11:54:42.927Z",
-  "type": "removed",
-  "id": "gh-alicebrown323-pro-tools-desktop",
-  "title": "pro-tools-desktop"
  }
 ]
