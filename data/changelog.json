@@ -1,5 +1,113 @@
 [
  {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "qc-hidden",
+  "id": "gh-kowalczyk12-chatgpt-desktop-manager",
+  "title": "chatgpt-desktop-manager"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "qc-hidden",
+  "id": "ph-nullfar",
+  "title": "nullfar"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "aw-texturelab",
+  "title": "TextureLab"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-nobody-knows-my-app",
+  "title": "Nobody Knows My App"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-parallel-ai-for-google-ads",
+  "title": "Parallel AI for Google Ads"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-heydot",
+  "title": "HeyDot"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-rystic",
+  "title": "Rystic"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-nullfar",
+  "title": "nullfar"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-adctrl",
+  "title": "AdCtrl"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-opencrawl",
+  "title": "OpenCrawl"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-dekho-ui-models",
+  "title": "Dekho UI Models"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-trophy-2-0",
+  "title": "Trophy 2.0"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-scholar-search-by-context-dev",
+  "title": "Scholar Search by Context.dev"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-contentin-for-agents",
+  "title": "ContentIn for Agents"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-superserve",
+  "title": "Superserve"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-adject-3-0",
+  "title": "Adject 3.0"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "ph-cadyam",
+  "title": "CadYam"
+ },
+ {
+  "at": "2026-11-30T22:04:55.135Z",
+  "type": "added",
+  "id": "gh-kowalczyk12-chatgpt-desktop-manager",
+  "title": "chatgpt-desktop-manager"
+ },
+ {
   "at": "2026-11-30T20:55:17.643Z",
   "type": "qc-hidden",
   "id": "ph-fere-ai-2-0",
@@ -489,114 +597,6 @@
   "at": "2026-11-29T23:53:54.475Z",
   "type": "removed",
   "id": "gh-columnpheasantvoid-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-centralmistir-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-chunkzenobey-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-chancellorruffle-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-cementduckcry-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-coastorbcalm-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-cityoepurify-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-championegret-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-chainderrick-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-closedthroughlobby-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-coatpathvalve-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-cockatricedeputy-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-celestialassembly-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-clawdukesmelter-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-circlechandlersack-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-ceilingbuffalopray64-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-classhalberdier-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-chromeseamanpatch60-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-calmsagetrolley-ai-manus",
   "title": "ai--manus"
  }
 ]
