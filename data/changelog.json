@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-30T04:24:01.480Z",
+  "type": "added",
+  "id": "gh-itsthecsguy-ratchet",
+  "title": "ratchet"
+ },
+ {
   "at": "2026-11-30T03:09:39.400Z",
   "type": "added",
   "id": "gh-washer46-deepseek-r1-local-fp8-x64",
@@ -592,11 +598,5 @@
   "type": "removed",
   "id": "gh-onestardao-wfgy",
   "title": "WFGY"
- },
- {
-  "at": "2026-11-29T16:55:10.557Z",
-  "type": "added",
-  "id": "gh-lumtekvn-lumreels",
-  "title": "lumreels"
  }
 ]
