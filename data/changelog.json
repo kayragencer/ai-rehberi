@@ -1,5 +1,59 @@
 [
  {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "qc-hidden",
+  "id": "ph-fere-ai-2-0",
+  "title": "Fere AI 2.0"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-munito-ai",
+  "title": "Munito AI"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-glm-5-4",
+  "title": "GLM-5.4"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-mai-cyber-2-flash",
+  "title": "MAI Cyber 2 Flash"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-aeosome",
+  "title": "AEOsome"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-fastn",
+  "title": "fastn"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-skillland",
+  "title": "Skillland"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-fere-ai-2-0",
+  "title": "Fere AI 2.0"
+ },
+ {
+  "at": "2026-11-30T20:55:17.643Z",
+  "type": "added",
+  "id": "ph-voice-cursor",
+  "title": "Voice Cursor"
+ },
+ {
   "at": "2026-11-30T20:09:33.418Z",
   "type": "qc-hidden",
   "id": "gh-wzc520pyfm-open-intelligent-ui",
@@ -543,60 +597,6 @@
   "at": "2026-11-29T22:54:59.019Z",
   "type": "removed",
   "id": "gh-calmsagetrolley-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-cascadepidetach-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-codestalkerform-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-coatflamevice-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-caretakerrhythm-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-breezefutrap-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-breezesamuraiplay-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-bridgeshuconform-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-borderorioleprime-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T22:54:59.019Z",
-  "type": "removed",
-  "id": "gh-buntingbreed-ai-manus",
   "title": "ai--manus"
  }
 ]
