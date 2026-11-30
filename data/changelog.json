@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-30T12:10:40.506Z",
+  "type": "removed",
+  "id": "gh-colonyproduction-ai-manus",
+  "title": "ai--manus"
+ },
+ {
   "at": "2026-11-30T10:29:58.338Z",
   "type": "qc-hidden",
   "id": "gh-quietbig-image-line-sytrus",
@@ -591,12 +597,6 @@
   "at": "2026-11-29T21:54:34.614Z",
   "type": "removed",
   "id": "gh-artisanarouse-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-amplitudepikemanheed-ai-manus",
   "title": "ai--manus"
  }
 ]
