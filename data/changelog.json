@@ -1,5 +1,65 @@
 [
  {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "qc-hidden",
+  "id": "gh-foley67-cherry-studio-llm-local-ai",
+  "title": "cherry-studio-llm-local-ai"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-seedance-2-5-flash-reference-video",
+  "title": "seedance-2-5-flash-reference-video"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-seedance-2-5-flash-api-proxy",
+  "title": "seedance-2-5-flash-api-proxy"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-seedance-2-5-flash-api",
+  "title": "seedance-2-5-flash-api"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-seedance-2-5-flash-pricing",
+  "title": "seedance-2-5-flash-pricing"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-ai-video-api-gateway",
+  "title": "ai-video-api-gateway"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-seedance-2-5-flash-free-tier",
+  "title": "seedance-2-5-flash-free-tier"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-cheap-video-api",
+  "title": "cheap-video-api"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "hidden",
+  "id": "gh-fujc683-seedance-2-5-flash-alternatives",
+  "title": "seedance-2-5-flash-alternatives"
+ },
+ {
+  "at": "2026-11-30T18:17:37.057Z",
+  "type": "added",
+  "id": "gh-foley67-cherry-studio-llm-local-ai",
+  "title": "cherry-studio-llm-local-ai"
+ },
+ {
   "at": "2026-11-30T15:14:21.274Z",
   "type": "qc-hidden",
   "id": "gh-spree-spree",
@@ -537,66 +597,6 @@
   "at": "2026-11-29T22:54:59.019Z",
   "type": "removed",
   "id": "gh-brinkmousecastle-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-routeinferno-shamus-osint-ai-agent",
-  "title": "shamus-osint-ai-agent"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-polygonglazier-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-boardglacode-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-beastblazeattract-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-lightningeuchant-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-blendhokagedestroy-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-arcticprawnemporium-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-breakcartwright-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-amplitudeboss-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-archiveeutrough-ai-manus",
   "title": "ai--manus"
  }
 ]
