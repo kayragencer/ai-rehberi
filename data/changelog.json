@@ -1,5 +1,59 @@
 [
  {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "qc-hidden",
+  "id": "ph-bobble-do",
+  "title": "Bobble.do"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "hidden",
+  "id": "aw-coolgiftideas",
+  "title": "CoolGiftIdeas"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "added",
+  "id": "aw-1case",
+  "title": "1Case"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "added",
+  "id": "ph-oya-browser",
+  "title": "Oya Browser"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "added",
+  "id": "ph-bobble-do",
+  "title": "Bobble.do"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "added",
+  "id": "ph-not24get-me",
+  "title": "not24get.me"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "added",
+  "id": "ph-kogvio-2-0",
+  "title": "Kogvio 2.0"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "added",
+  "id": "ph-adsgroom",
+  "title": "AdsGroom"
+ },
+ {
+  "at": "2026-11-30T23:19:08.659Z",
+  "type": "added",
+  "id": "gh-igoraherne-spellcast3d",
+  "title": "Spellcast3d"
+ },
+ {
   "at": "2026-11-30T22:04:55.135Z",
   "type": "qc-hidden",
   "id": "gh-kowalczyk12-chatgpt-desktop-manager",
@@ -544,59 +598,5 @@
   "type": "added",
   "id": "gh-seleniumartifact-t2i-fp8",
   "title": "t2i-fp8"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "added",
-  "id": "gh-lrahimi24-applio-fp8",
-  "title": "applio-fp8"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "added",
-  "id": "gh-closure5573-facefusion-fp8",
-  "title": "facefusion-fp8"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "added",
-  "id": "gh-mays69426-oobabooga-webui",
-  "title": "oobabooga-webui"
- },
- {
-  "at": "2026-11-30T04:24:01.480Z",
-  "type": "added",
-  "id": "gh-itsthecsguy-ratchet",
-  "title": "ratchet"
- },
- {
-  "at": "2026-11-30T03:09:39.400Z",
-  "type": "added",
-  "id": "gh-washer46-deepseek-r1-local-fp8-x64",
-  "title": "deepseek-r1-local-fp8-x64"
- },
- {
-  "at": "2026-11-30T03:09:39.400Z",
-  "type": "added",
-  "id": "gh-flagstoneharvest-onetrainer-portable-x64",
-  "title": "onetrainer-portable-x64"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-celestialdritrough-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-circumferencebeat-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T23:53:54.475Z",
-  "type": "removed",
-  "id": "gh-columnpheasantvoid-ai-manus",
-  "title": "ai--manus"
  }
 ]
