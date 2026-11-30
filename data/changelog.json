@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-11-30T13:27:38.484Z",
+  "type": "qc-hidden",
+  "id": "gh-srinivas-chauhan-image-line-sakura",
+  "title": "image-line-sakura"
+ },
+ {
+  "at": "2026-11-30T13:27:38.484Z",
+  "type": "qc-hidden",
+  "id": "gh-simplexai-labs-polystrata",
+  "title": "PolyStrata"
+ },
+ {
+  "at": "2026-11-30T13:27:38.484Z",
+  "type": "added",
+  "id": "gh-srinivas-chauhan-image-line-sakura",
+  "title": "image-line-sakura"
+ },
+ {
   "at": "2026-11-30T12:10:40.506Z",
   "type": "removed",
   "id": "gh-colonyproduction-ai-manus",
@@ -579,24 +597,6 @@
   "at": "2026-11-29T21:54:34.614Z",
   "type": "removed",
   "id": "gh-archeramplify-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-agentlobster-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-ceilingthunderretort-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-artisanarouse-ai-manus",
   "title": "ai--manus"
  }
 ]
