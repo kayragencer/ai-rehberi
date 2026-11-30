@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-30T15:14:21.274Z",
+  "type": "qc-hidden",
+  "id": "gh-spree-spree",
+  "title": "spree"
+ },
+ {
   "at": "2026-11-30T13:27:38.484Z",
   "type": "qc-hidden",
   "id": "gh-srinivas-chauhan-image-line-sakura",
@@ -591,12 +597,6 @@
   "at": "2026-11-29T21:54:34.614Z",
   "type": "removed",
   "id": "gh-archiveeutrough-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-archeramplify-ai-manus",
   "title": "ai--manus"
  }
 ]
