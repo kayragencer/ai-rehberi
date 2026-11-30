@@ -1,5 +1,287 @@
 [
  {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-shepherdcypress-langflow-local-ai",
+  "title": "langflow-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-gilding-chunk-flowframes-fp8",
+  "title": "flowframes-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-changelogopenid463-chattts-fp8",
+  "title": "chattts-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-pebblelumen31-pinokio-local-ai",
+  "title": "pinokio-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-mtls652-chatgpt-desktop-manager",
+  "title": "chatgpt-desktop-manager"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-erikbhat76-qwen-fp8",
+  "title": "qwen-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-terrance64-kling-ai-portable",
+  "title": "kling-ai-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-covejuniper595-flux-local-ai",
+  "title": "flux-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-martin9983-moss-portable",
+  "title": "moss-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-reeves403-uncensored-fp8",
+  "title": "uncensored-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-jeffereyn163-gpt2-webui",
+  "title": "gpt2-webui"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-finch30-cosyvoice-portable",
+  "title": "cosyvoice-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-gaborhood-ldsr-portable",
+  "title": "ldsr-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-rebecca36334-upscayl-local-ai",
+  "title": "upscayl-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-screedelta61-uvr5-local-ai",
+  "title": "uvr5-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-kiln-port-gpt4all-portable",
+  "title": "gpt4all-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-cirque256-hyper-sd-portable",
+  "title": "hyper-sd-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-protobufrafters13-fooocus-fp8",
+  "title": "fooocus-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-lacquerflaky83-swarmui-cuda",
+  "title": "swarmui-cuda"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-seleniumartifact-t2i-fp8",
+  "title": "t2i-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-lrahimi24-applio-fp8",
+  "title": "applio-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-closure5573-facefusion-fp8",
+  "title": "facefusion-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "qc-hidden",
+  "id": "gh-mays69426-oobabooga-webui",
+  "title": "oobabooga-webui"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "restored",
+  "id": "gh-lilmgenius-paperthin",
+  "title": "paperthin"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-mtls652-chatgpt-desktop-manager",
+  "title": "chatgpt-desktop-manager"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-shepherdcypress-langflow-local-ai",
+  "title": "langflow-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-gilding-chunk-flowframes-fp8",
+  "title": "flowframes-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-changelogopenid463-chattts-fp8",
+  "title": "chattts-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-pebblelumen31-pinokio-local-ai",
+  "title": "pinokio-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-erikbhat76-qwen-fp8",
+  "title": "qwen-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-terrance64-kling-ai-portable",
+  "title": "kling-ai-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-covejuniper595-flux-local-ai",
+  "title": "flux-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-martin9983-moss-portable",
+  "title": "moss-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-reeves403-uncensored-fp8",
+  "title": "uncensored-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-jeffereyn163-gpt2-webui",
+  "title": "gpt2-webui"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-finch30-cosyvoice-portable",
+  "title": "cosyvoice-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-gaborhood-ldsr-portable",
+  "title": "ldsr-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-rebecca36334-upscayl-local-ai",
+  "title": "upscayl-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-screedelta61-uvr5-local-ai",
+  "title": "uvr5-local-ai"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-kiln-port-gpt4all-portable",
+  "title": "gpt4all-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-cirque256-hyper-sd-portable",
+  "title": "hyper-sd-portable"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-protobufrafters13-fooocus-fp8",
+  "title": "fooocus-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-lacquerflaky83-swarmui-cuda",
+  "title": "swarmui-cuda"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-seleniumartifact-t2i-fp8",
+  "title": "t2i-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-lrahimi24-applio-fp8",
+  "title": "applio-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-closure5573-facefusion-fp8",
+  "title": "facefusion-fp8"
+ },
+ {
+  "at": "2026-11-30T06:24:16.885Z",
+  "type": "added",
+  "id": "gh-mays69426-oobabooga-webui",
+  "title": "oobabooga-webui"
+ },
+ {
   "at": "2026-11-30T04:24:01.480Z",
   "type": "added",
   "id": "gh-itsthecsguy-ratchet",
@@ -316,287 +598,5 @@
   "type": "removed",
   "id": "gh-studentseparate-ai-manus",
   "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-brickassemblyrepel-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-channelsparrowyank-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-apparitionbowyerport-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-bandbeetleruminate-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-armysystemsun-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-psychenotecorridor-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-pyramidteachermap-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-basingradejudge-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-avalanchegnatbeat95-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-sortguardian-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-blendoasheave-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-cloudryospeed-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T21:54:34.614Z",
-  "type": "removed",
-  "id": "gh-avenuemistravage47-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-analogflitempo-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-avenuebudgieshop-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-barricadesenior-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-bannerzurpray-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-beigeexecutivefix-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-armsworminterface-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-boardblazegrid-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-hurricanemonarchdart-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-lowbydemodulator-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-boarddrunail-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-gryphonempress-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-assassinswandemolish-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-winnerbrokerbarrow-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-clampoverlord46-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-beigeloencoder-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-beigeheadstore-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-brickmosquito-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-barriercenter-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-apothecarydesign-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-admiralemporium-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-torusbarbarianmap9-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-bannercatbird-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-westlightningmove-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-tealagentrevive-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-feathershosmash-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-atomemissary-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-bravecrownvalve-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-bladesmithpanel-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-boldpleinverter-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "removed",
-  "id": "gh-advisorshake-ai-manus",
-  "title": "ai--manus"
- },
- {
-  "at": "2026-11-29T20:56:08.956Z",
-  "type": "added",
-  "id": "gh-skillland-io-skills",
-  "title": "skills"
- },
- {
-  "at": "2026-11-29T18:58:49.086Z",
-  "type": "hidden",
-  "id": "gh-observedobserver-chatgpt-i18n",
-  "title": "chatgpt-i18n"
- },
- {
-  "at": "2026-11-29T18:58:49.086Z",
-  "type": "hidden",
-  "id": "aw-ask-command",
-  "title": "Ask Command"
- },
- {
-  "at": "2026-11-29T16:55:10.557Z",
-  "type": "removed",
-  "id": "gh-onestardao-wfgy",
-  "title": "WFGY"
  }
 ]
