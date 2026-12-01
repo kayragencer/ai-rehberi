@@ -1859,6 +1859,7 @@ function mmCiz() {
       '<span class="flex rounded-lg overflow-hidden border dark:border-gray-700 border-gray-300 text-[10px]"><span class="px-2 py-0.5 ' + (LANG === 'tr' ? 'bg-purple-600 text-white' : 'text-gray-400') + '">TR</span><span class="px-2 py-0.5 ' + (LANG === 'en' ? 'bg-purple-600 text-white' : 'text-gray-400') + '">EN</span></span></button>' +
     (sbAdmin ? mmSatir('lock', 'Yönetim Paneli', 'sayfa:admin', appState.activePage === 'admin') : '') +
     mmSatir('help', 'Yardım Merkezi', 'yardim') +
+    mmSatir('message', 'Topluluk Forumu', 'forum') +
     mmSatir('message', 'Öneri / Şikayet', 'oneri') +
     '</div><div class="p-1.5 border-t dark:border-gray-800 border-gray-100">' + mmBaslik('Yasal') +
     '<div class="px-3 pb-2 flex flex-wrap gap-x-3 gap-y-1.5 text-[11px] text-gray-400">' +
@@ -1892,6 +1893,7 @@ document.addEventListener('click', function (e) {
     else if (a.indexOf('yasal:') === 0) openLegal(a.slice(6));
     else if (a === 'hesap') { if (profile.loggedIn) pmGit('profil'); else pmAuthTikla(); }
     else if (a === 'yardim') { var p = document.getElementById('asstPanel'); if (p && p.classList.contains('hidden')) toggleAssistant(); }
+    else if (a === 'forum') location.href = '/forum/';
     else if (a === 'oneri') pmGit('oneri');
     return;
   }
@@ -2959,6 +2961,7 @@ function startApp() {
   started = true;
   appState.allTools = buildDatabase();
   loadProfile(); sbBaslat(); sifreGozleri(); renderExamples(); renderHomeExamples(); renderHomeSections(); renderNav();
+  if (/[?&]giris=1/.test(location.search)) setTimeout(function () { if (!profile.loggedIn) pmAuthTikla(); }, 500);
   fillPromptSelects(); buildPrompt();
   startPlaceholderRotation();
   try {

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topluluk Forumu | Senin Yapay Zekan</title>
+<meta name="description" content="Yapay zekâ kullananların buluştuğu mini forum: kendini tanıt, soru sor, işini göster. Okumak için üyelik gerekmez.">
+<link rel="canonical" href="https://seninyapayzekan.com/forum/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Senin Yapay Zekan">
+<meta property="og:title" content="Topluluk Forumu | Senin Yapay Zekan">
+<meta property="og:description" content="Yapay zekâ kullananların buluştuğu mini forum: kendini tanıt, soru sor, işini göster.">
+<meta property="og:url" content="https://seninyapayzekan.com/forum/">
+<meta property="og:image" content="https://seninyapayzekan.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css">
+<style>
+.top .bar .right{display:flex;align-items:center;gap:8px;font-size:13px}
+.top nav a.on{background:#1e0b33;color:#d8b4fe}
+.who{color:var(--mut);max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lnk{background:none;border:0;color:var(--mut);font:inherit;font-size:13px;cursor:pointer;padding:6px 8px;border-radius:8px}
+.lnk:hover{color:var(--ink);background:#18181b}
+.lnk.danger:hover{color:#f87171}
+.lnk.acc{color:#d8b4fe}
+.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.sm{padding:8px 16px;font-size:14px}
+.fld{width:100%;background:#0a0a0c;border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:11px 13px;font:inherit;font-size:15px}
+.fld:focus{outline:none;border-color:var(--acc)}
+textarea.fld{min-height:110px;resize:vertical;line-height:1.5}
+.lbl{display:block;font-size:13px;color:var(--mut);margin:0 0 6px}
+.form{display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.msg{padding:10px 14px;border-radius:12px;font-size:14px;margin:0 0 14px;border:1px solid var(--line);background:#0a0a0c}
+.msg.err{border-color:#7f1d1d;background:#220a0a;color:#fca5a5}
+.msg.ok{border-color:#14532d;background:#06220f;color:var(--ok)}
+.rooms{display:grid;gap:12px}
+.room{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:border-color .15s}
+.room:hover{border-color:var(--acc)}
+.room .t{font-weight:800;font-size:17px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.room .t small{font-weight:600;font-size:12px;color:var(--mut);white-space:nowrap}
+.room p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.topic{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:10px;transition:border-color .15s}
+.topic:hover{border-color:var(--acc)}
+.topic .t{font-weight:700;overflow-wrap:anywhere}
+.meta{font-size:12px;color:var(--mut);margin-top:3px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px}
+.post.first{border-color:#3b1a63}
+.post .hd{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:8px;flex-wrap:wrap}
+.post .by{font-weight:700;font-size:14px}
+.post .when{font-size:12px;color:var(--mut)}
+.post .txt{white-space:pre-wrap;overflow-wrap:anywhere;color:#e4e4e7;margin:0}
+.post .act{display:flex;gap:2px;margin:10px -8px -6px;flex-wrap:wrap}
+.post.gizli{opacity:.6;border-style:dashed}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;background:#220a0a;color:#fca5a5;border:1px solid #7f1d1d;margin-left:6px}
+.rep{margin-top:10px;display:grid;gap:8px}
+.note{color:var(--mut);font-size:14px;background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:14px 16px}
+.note a,.crumbs a.acc{color:#d8b4fe}
+.empty{color:var(--mut);padding:18px 0}
+.rules{font-size:12px;color:var(--mut);margin-top:22px}
+@media(max-width:640px){.top nav a{padding:7px 6px;font-size:13px}.who{display:none}.brand span{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="/"><img src="/logo-header.png" width="32" height="32" alt=""><span>Senin Yapay Zekan</span></a>
+  <nav><a href="/">Ana Sayfa</a><a href="/#araclar">Araçlar</a><a href="/#haberler">Haberler</a><a href="/forum/" class="on">Forum</a></nav>
+  <div class="right" id="auth"></div>
+</div></header>
+<main class="wrap" id="app"><p class="empty">Yükleniyor…</p></main>
+<footer class="foot"><div class="wrap">
+  <div class="links"><a href="/hakkinda/">Nasıl seçiyoruz?</a><a href="/#yasal/gizlilik">Gizlilik Politikası</a><a href="/#yasal/kvkk">KVKK Aydınlatma Metni</a><a href="/#yasal/kullanim-sartlari">Kullanım Şartları</a><a href="/#yasal/cerezler">Çerez Politikası</a></div>
+  <div>© 2026 Senin Yapay Zekan</div>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script>
+(function () {
+'use strict';
+var SB = window.supabase.createClient('https://swzynrjalzyripvfiggz.supabase.co', 'sb_publishable_bTVyvB-Q9sQ8Isco8lqq0w_pWw0G0IZ');
+var app = document.getElementById('app'), authBox = document.getElementById('auth');
+var user = null, admin = false, ready = false, loginAcik = false, kayitliOda = {}, adSayfa = 20;
+
+/* ---------- yardimcilar ---------- */
+function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function add(p) { for (var i = 1; i < arguments.length; i++) if (arguments[i]) p.appendChild(arguments[i]); return p; }
+function btn(text, cls, fn) { var b = el('button', cls, text); b.type = 'button'; if (fn) b.onclick = fn; return b; }
+function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); return n; }
+function zaman(s) {
+  var d = new Date(s), f = (Date.now() - d.getTime()) / 1000;
+  if (f < 60) return 'az önce';
+  if (f < 3600) return Math.floor(f / 60) + ' dk önce';
+  if (f < 86400) return Math.floor(f / 3600) + ' saat önce';
+  if (f < 86400 * 7) return Math.floor(f / 86400) + ' gün önce';
+  return d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+function hata(err) {
+  var m = (err && (err.message || err.error_description)) || '';
+  if (/cok_hizli/.test(m)) return 'Çok hızlı yazıyorsun. Biraz bekleyip tekrar dene.';
+  if (/konu_yok/.test(m)) return 'Bu konu artık yok.';
+  if (/invalid login credentials/i.test(m)) return 'E-posta veya şifre hatalı.';
+  if (/email not confirmed/i.test(m)) return 'E-postanı henüz doğrulamadın. Mailindeki linke tıkla (Spam klasörüne de bak).';
+  if (/rate limit|too many/i.test(m)) return 'Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.';
+  if (/network|fetch/i.test(m)) return 'Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.';
+  if (/check constraint|violates/i.test(m)) return 'Başlık veya metin uzunluğu uygun değil.';
+  return 'Bir hata oluştu. Lütfen tekrar dene.';
+}
+function mesaj(tip, text) { return el('div', 'msg ' + tip, text); }
+function baslik(t, d) { document.title = (t ? t + ' | ' : '') + 'Forum | Senin Yapay Zekan'; if (d) { var m = document.querySelector('meta[name=description]'); if (m) m.content = d; } }
+function girisNotu(metin) {
+  var n = el('div', 'note');
+  n.appendChild(document.createTextNode(metin + ' '));
+  var b = btn('Giriş yap', 'lnk acc', function () { loginAcik = true; ustCiz(); window.scrollTo(0, 0); });
+  n.appendChild(b);
+  n.appendChild(document.createTextNode(' veya '));
+  var a = el('a', null, 'kayıt ol'); a.href = '/?giris=1'; a.style.color = '#d8b4fe'; a.style.textDecoration = 'underline';
+  n.appendChild(a); n.appendChild(document.createTextNode('.'));
+  return n;
+}
+
+/* ---------- ust cubuk: giris ---------- */
+function ustCiz() {
+  clear(authBox);
+  if (!ready) return;
+  if (user) {
+    var ad = (user.user_metadata && user.user_metadata.name) || user.email || '';
+    add(authBox, el('span', 'who', ad), btn('Çıkış', 'lnk', function () { SB.auth.signOut(); }));
+    return;
+  }
+  add(authBox, btn('Giriş yap', 'lnk acc', function () { loginAcik = !loginAcik; ustCiz(); render(); }));
+}
+function loginFormu() {
+  var f = el('form', 'box form');
+  f.appendChild(el('h2', null, 'Giriş yap'));
+  var m = el('div'); var e = el('input', 'fld'); e.type = 'email'; e.required = true; e.placeholder = 'E-posta'; e.autocomplete = 'email';
+  var p = el('input', 'fld'); p.type = 'password'; p.required = true; p.placeholder = 'Şifre'; p.autocomplete = 'current-password';
+  var r = el('div', 'row'); var g = btn('Giriş yap', 'btn sm'); g.type = 'submit';
+  var k = el('a', 'lnk', 'Hesabın yok mu? Kayıt ol'); k.href = '/?giris=1';
+  add(r, g, btn('Vazgeç', 'lnk', function () { loginAcik = false; render(); }), k);
+  add(f, m, e, p, r);
+  f.onsubmit = function (ev) {
+    ev.preventDefault(); g.disabled = true; clear(m);
+    SB.auth.signInWithPassword({ email: e.value.trim(), password: p.value }).then(function (r) {
+      g.disabled = false;
+      if (r.error) { m.appendChild(mesaj('err', hata(r.error))); return; }
+      loginAcik = false;
+    });
+  };
+  return f;
+}
+
+/* ---------- gorunumler ---------- */
+function yol() { var h = location.hash.replace(/^#\/?/, '').split('/'); return { t: h[0] || '', id: h[1] || '' }; }
+function render() {
+  if (!ready) return;
+  var y = yol();
+  clear(app);
+  if (loginAcik && !user) app.appendChild(loginFormu());
+  if (y.t === 'oda' && y.id) odaGoster(y.id);
+  else if (y.t === 'konu' && /^\d+$/.test(y.id)) konuGoster(+y.id);
+  else odalarGoster();
+}
+function kirinti(parts) {
+  var c = el('nav', 'crumbs');
+  parts.forEach(function (p, i) {
+    if (i) c.appendChild(document.createTextNode(' › '));
+    if (p[1]) { var a = el('a', null, p[0]); a.href = p[1]; c.appendChild(a); } else c.appendChild(el('span', null, p[0]));
+  });
+  return c;
+}
+
+function odalarGoster() {
+  baslik('', 'Yapay zekâ kullananların buluştuğu mini forum: kendini tanıt, soru sor, işini göster.');
+  add(app, el('h1', 'ph', 'Topluluk Forumu'),
+    el('p', 'intro', 'Yapay zekâ ile bir şeyler yapanların buluşma yeri. Okumak için üyelik gerekmez; yazmak için giriş yapman yeterli.'));
+  var liste = el('div', 'rooms'); liste.appendChild(el('p', 'empty', 'Odalar yükleniyor…')); app.appendChild(liste);
+  SB.from('forum_rooms').select('*').order('sort').then(function (r) {
+    clear(liste);
+    if (r.error) { liste.appendChild(mesaj('err', 'Odalar yüklenemedi. Sayfayı yenile.')); return; }
+    r.data.forEach(function (o) {
+      kayitliOda[o.id] = o;
+      var a = el('a', 'room'); a.href = '#oda/' + o.id;
+      var t = el('div', 't'); t.appendChild(el('span', null, o.title));
+      var s = el('small', null, ''); t.appendChild(s);
+      add(a, t, el('p', null, o.description)); liste.appendChild(a);
+      SB.from('forum_topics').select('id', { count: 'exact', head: true }).eq('room_id', o.id).eq('hidden', false).then(function (c) {
+        if (!c.error) s.textContent = c.count + ' konu';
+      });
+    });
+  });
+  add(app, el('p', 'rules', 'Kurallar: saygılı ol, kişisel bilgi (telefon, adres, şifre) paylaşma, reklam ve spam yapma. Uygunsuz bir içerik görürsen “Şikâyet et” düğmesini kullan; 3 şikâyet alan içerik otomatik gizlenir.'));
+}
+
+function odaGoster(id) {
+  var oda = kayitliOda[id];
+  function ciz(o) {
+    if (!o) { add(app, kirinti([['Forum', '/forum/']]), mesaj('err', 'Böyle bir oda yok.')); return; }
+    baslik(o.title, o.description);
+    add(app, kirinti([['Forum', '/forum/'], [o.title]]), el('h1', 'ph', o.title), el('p', 'intro', o.description));
+    var yaz = el('div'); app.appendChild(yaz);
+    if (user) {
+      var kapali = btn('Yeni konu aç', 'btn sm', function () { clear(yaz); yaz.appendChild(konuFormu(o.id)); });
+      yaz.appendChild(kapali);
+    } else yaz.appendChild(girisNotu('Konu açmak için'));
+    app.appendChild(el('h2', 'sh', 'Konular'));
+    var liste = el('div'); app.appendChild(liste);
+    var dahaBox = el('div'); app.appendChild(dahaBox);
+    var sayfa = 0;
+    function yukle() {
+      var bas = sayfa * adSayfa;
+      SB.from('forum_topics').select('id,title,author,reply_count,last_activity,created_at,hidden')
+        .eq('room_id', o.id).order('last_activity', { ascending: false }).range(bas, bas + adSayfa - 1).then(function (r) {
+          clear(dahaBox);
+          if (r.error) { liste.appendChild(mesaj('err', 'Konular yüklenemedi.')); return; }
+          if (!r.data.length && !sayfa) { liste.appendChild(el('p', 'empty', 'Henüz konu yok. İlk konuyu sen aç!')); return; }
+          r.data.forEach(function (k) {
+            var a = el('a', 'topic' + (k.hidden ? ' gizli' : '')); a.href = '#konu/' + k.id;
+            var t = el('div', 't', k.title); if (k.hidden) t.appendChild(el('span', 'tag', 'gizli'));
+            add(a, t, el('div', 'meta', k.author + ' · ' + zaman(k.created_at) + ' · ' + k.reply_count + ' cevap' + (k.reply_count ? ' · son hareket ' + zaman(k.last_activity) : '')));
+            liste.appendChild(a);
+          });
+          if (r.data.length === adSayfa) dahaBox.appendChild(btn('Daha fazla göster', 'btn ghost sm', function () { sayfa++; yukle(); }));
+        });
+    }
+    yukle();
+  }
+  if (oda) ciz(oda);
+  else SB.from('forum_rooms').select('*').eq('id', id).maybeSingle().then(function (r) { if (r.data) kayitliOda[id] = r.data; ciz(r.data); });
+}
+
+function konuFormu(odaId) {
+  var f = el('form', 'box form'); var m = el('div');
+  var t = el('input', 'fld'); t.maxLength = 120; t.placeholder = 'Başlık'; t.required = true;
+  var b = el('textarea', 'fld'); b.maxLength = 3000; b.placeholder = 'Yazını buraya yaz…'; b.required = true;
+  var g = btn('Konuyu aç', 'btn sm'); g.type = 'submit';
+  var r = el('div', 'row'); add(r, g, btn('Vazgeç', 'lnk', function () { render(); }));
+  f.appendChild(el('h2', null, 'Yeni konu'));
+  var l1 = el('label', 'lbl', 'Başlık'); var l2 = el('label', 'lbl', 'Mesajın');
+  add(f, m, l1, t, l2, b, r);
+  f.onsubmit = function (ev) {
+    ev.preventDefault(); clear(m);
+    var bs = t.value.trim(), tx = b.value.trim();
+    if (bs.length < 3) { m.appendChild(mesaj('err', 'Başlık en az 3 karakter olmalı.')); return; }
+    if (tx.length < 2) { m.appendChild(mesaj('err', 'Mesaj çok kısa.')); return; }
+    g.disabled = true;
+    SB.from('forum_topics').insert({ room_id: odaId, title: bs, body: tx }).select('id').single().then(function (r) {
+      if (r.error) { g.disabled = false; m.appendChild(mesaj('err', hata(r.error))); return; }
+      location.hash = 'konu/' + r.data.id;
+    });
+  };
+  return f;
+}
+
+function sikayetKutusu(hedef, kutu) {
+  var f = el('form', 'rep');
+  var i = el('input', 'fld'); i.maxLength = 300; i.placeholder = 'Neden şikâyet ediyorsun? (isteğe bağlı)';
+  var r = el('div', 'row'); var g = btn('Şikâyet et', 'btn sm'); g.type = 'submit';
+  add(r, g, btn('Vazgeç', 'lnk', function () { kutu.removeChild(f); }));
+  add(f, i, r);
+  f.onsubmit = function (ev) {
+    ev.preventDefault(); g.disabled = true;
+    var veri = { reason: i.value.trim() }; veri[hedef.tip + '_id'] = hedef.id;
+    SB.from('forum_reports').insert(veri).then(function (s) {
+      var yeni;
+      if (!s.error) yeni = mesaj('ok', 'Şikâyetin alındı. Teşekkürler.');
+      else if (s.error.code === '23505') yeni = mesaj('ok', 'Bu içeriği zaten şikâyet ettin.');
+      else yeni = mesaj('err', hata(s.error));
+      kutu.replaceChild(yeni, f);
+    });
+  };
+  return f;
+}
+
+function yaziKutusu(k, tip, ilk, konu) {
+  // k: satir, tip: 'topic' | 'reply'
+  var d = el('div', 'post' + (ilk ? ' first' : '') + (k.hidden ? ' gizli' : ''));
+  var hd = el('div', 'hd'); var by = el('span', 'by', k.author);
+  if (k.hidden) by.appendChild(el('span', 'tag', 'gizli'));
+  add(hd, by, el('span', 'when', zaman(k.created_at)));
+  d.appendChild(hd);
+  d.appendChild(el('p', 'txt', k.body));
+  var act = el('div', 'act'); var alt = el('div');
+  if (user) {
+    if (user.id !== k.user_id) act.appendChild(btn('Şikâyet et', 'lnk', function () {
+      if (!alt.firstChild) alt.appendChild(sikayetKutusu({ tip: tip === 'topic' ? 'topic' : 'reply', id: k.id }, alt));
+    }));
+    if (user.id === k.user_id || admin) {
+      var sil = btn('Sil', 'lnk danger', function () {
+        if (sil.textContent === 'Sil') { sil.textContent = 'Emin misin? Tekrar tıkla'; setTimeout(function () { sil.textContent = 'Sil'; }, 4000); return; }
+        sil.disabled = true;
+        SB.from(tip === 'topic' ? 'forum_topics' : 'forum_replies').delete().eq('id', k.id).then(function (r) {
+          if (r.error) { sil.disabled = false; alt.appendChild(mesaj('err', hata(r.error))); return; }
+          if (tip === 'topic') location.hash = 'oda/' + konu.room_id; else render();
+        });
+      });
+      act.appendChild(sil);
+    }
+    if (admin) act.appendChild(btn(k.hidden ? 'Göster' : 'Gizle', 'lnk', function () {
+      SB.from(tip === 'topic' ? 'forum_topics' : 'forum_replies').update({ hidden: !k.hidden }).eq('id', k.id).then(function () { render(); });
+    }));
+  }
+  if (act.firstChild) d.appendChild(act);
+  d.appendChild(alt);
+  return d;
+}
+
+function konuGoster(id) {
+  var kap = el('div'); app.appendChild(kap); kap.appendChild(el('p', 'empty', 'Yükleniyor…'));
+  SB.from('forum_topics').select('*').eq('id', id).maybeSingle().then(function (r) {
+    clear(kap);
+    if (r.error || !r.data) { add(kap, kirinti([['Forum', '/forum/']]), mesaj('err', 'Bu konu bulunamadı veya kaldırılmış.')); baslik('Konu bulunamadı'); return; }
+    var k = r.data, oda = kayitliOda[k.room_id];
+    if (!oda) { SB.from('forum_rooms').select('*').eq('id', k.room_id).maybeSingle().then(function (q) { if (q.data) { kayitliOda[k.room_id] = q.data; var a = kap.querySelector('.crumbs a[href^="#oda"]'); if (a) a.textContent = q.data.title; } }); }
+    baslik(k.title, k.body.slice(0, 150));
+    add(kap, kirinti([['Forum', '/forum/'], [oda ? oda.title : 'Oda', '#oda/' + k.room_id], [k.title.length > 40 ? k.title.slice(0, 40) + '…' : k.title]]));
+    var bs = el('h1', 'ph', k.title); bs.style.fontSize = 'clamp(22px,4.5vw,30px)'; kap.appendChild(bs);
+    kap.appendChild(yaziKutusu(k, 'topic', true, k));
+    kap.appendChild(el('h2', 'sh', k.reply_count ? k.reply_count + ' cevap' : 'Cevaplar'));
+    var liste = el('div'); kap.appendChild(liste);
+    var yazi = el('div'); kap.appendChild(yazi);
+    function cevapla() {
+      clear(yazi);
+      if (!user) { yazi.appendChild(girisNotu('Cevap yazmak için')); return; }
+      var f = el('form', 'box form'); var m = el('div');
+      var b = el('textarea', 'fld'); b.maxLength = 2000; b.placeholder = 'Cevabını yaz…'; b.required = true;
+      var g = btn('Cevapla', 'btn sm'); g.type = 'submit';
+      add(f, el('h2', null, 'Cevap yaz'), m, b, g);
+      f.onsubmit = function (ev) {
+        ev.preventDefault(); clear(m);
+        var tx = b.value.trim();
+        if (tx.length < 2) { m.appendChild(mesaj('err', 'Cevap çok kısa.')); return; }
+        g.disabled = true;
+        SB.from('forum_replies').insert({ topic_id: k.id, body: tx }).then(function (s) {
+          if (s.error) { g.disabled = false; m.appendChild(mesaj('err', hata(s.error))); return; }
+          render();
+        });
+      };
+      yazi.appendChild(f);
+    }
+    cevapla();
+    SB.from('forum_replies').select('*').eq('topic_id', k.id).order('created_at').limit(300).then(function (s) {
+      if (s.error) { liste.appendChild(mesaj('err', 'Cevaplar yüklenemedi.')); return; }
+      if (!s.data.length) liste.appendChild(el('p', 'empty', 'Henüz cevap yok. İlk cevabı sen yaz!'));
+      s.data.forEach(function (c) { liste.appendChild(yaziKutusu(c, 'reply', false, k)); });
+    });
+  });
+}
+
+/* ---------- baslangic ---------- */
+function oturum(session) {
+  var yeni = session && session.user || null;
+  var degisti = (user && user.id) !== (yeni && yeni.id);
+  user = yeni;
+  if (!user) { admin = false; ready = true; ustCiz(); render(); return; }
+  if (!degisti && ready) return;
+  SB.rpc('is_admin').then(function (r) { admin = !!(r && r.data === true); ready = true; ustCiz(); render(); },
+    function () { ready = true; ustCiz(); render(); });
+}
+SB.auth.onAuthStateChange(function (olay, session) { setTimeout(function () { oturum(session); }, 0); });
+SB.auth.getSession().then(function (r) { if (!ready) oturum(r.data && r.data.session); });
+window.addEventListener('hashchange', function () { render(); window.scrollTo(0, 0); });
+})();
+</script>
+</body>
+</html>
