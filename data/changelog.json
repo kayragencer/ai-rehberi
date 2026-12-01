@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-12-01T12:21:30.774Z",
+  "type": "qc-hidden",
+  "id": "gh-alexturkey-videoturko",
+  "title": "VideoTurko"
+ },
+ {
+  "at": "2026-12-01T12:21:30.774Z",
+  "type": "added",
+  "id": "gh-meka-im-google-trends-for-agent",
+  "title": "google-trends-for-agent"
+ },
+ {
   "at": "2026-12-01T09:48:26.595Z",
   "type": "qc-hidden",
   "id": "gh-shopnex-ai-shopnex",
@@ -586,17 +598,5 @@
   "type": "added",
   "id": "gh-gaborhood-ldsr-portable",
   "title": "ldsr-portable"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "added",
-  "id": "gh-rebecca36334-upscayl-local-ai",
-  "title": "upscayl-local-ai"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "added",
-  "id": "gh-screedelta61-uvr5-local-ai",
-  "title": "uvr5-local-ai"
  }
 ]
