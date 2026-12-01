@@ -1,5 +1,65 @@
 [
  {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "qc-hidden",
+  "id": "gh-vistagrove86-cherry-studio-llm-local-ai",
+  "title": "cherry-studio-llm-local-ai"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-monsterfromdeliver-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-ordercocoondrag-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-samuraivacuum-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-officialkind-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-primeiloscillate-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-restflyroller-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-powerorioledescribe-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "removed",
+  "id": "gh-optichokagecharm-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T22:00:08.834Z",
+  "type": "added",
+  "id": "gh-vistagrove86-cherry-studio-llm-local-ai",
+  "title": "cherry-studio-llm-local-ai"
+ },
+ {
   "at": "2026-12-01T20:05:23.842Z",
   "type": "qc-hidden",
   "id": "gh-nagisanzenin-nonhuman",
@@ -538,65 +598,5 @@
   "type": "qc-hidden",
   "id": "gh-covejuniper595-flux-local-ai",
   "title": "flux-local-ai"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-martin9983-moss-portable",
-  "title": "moss-portable"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-reeves403-uncensored-fp8",
-  "title": "uncensored-fp8"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-jeffereyn163-gpt2-webui",
-  "title": "gpt2-webui"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-finch30-cosyvoice-portable",
-  "title": "cosyvoice-portable"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-gaborhood-ldsr-portable",
-  "title": "ldsr-portable"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-rebecca36334-upscayl-local-ai",
-  "title": "upscayl-local-ai"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-screedelta61-uvr5-local-ai",
-  "title": "uvr5-local-ai"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-kiln-port-gpt4all-portable",
-  "title": "gpt4all-portable"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-cirque256-hyper-sd-portable",
-  "title": "hyper-sd-portable"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-protobufrafters13-fooocus-fp8",
-  "title": "fooocus-fp8"
  }
 ]
