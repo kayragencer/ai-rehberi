@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-01T23:50:37.307Z",
+  "type": "removed",
+  "id": "gh-nachalnikokk-manus-ai",
+  "title": "manus--ai"
+ },
+ {
+  "at": "2026-12-01T23:50:37.307Z",
+  "type": "removed",
+  "id": "gh-shoreaeromancer-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T23:50:37.307Z",
+  "type": "removed",
+  "id": "gh-primerollerportal-github-copilot-app",
+  "title": "GitHub-Copilot-app"
+ },
+ {
+  "at": "2026-12-01T23:50:37.307Z",
+  "type": "added",
+  "id": "aw-anypod",
+  "title": "Anypod"
+ },
+ {
+  "at": "2026-12-01T23:50:37.307Z",
+  "type": "added",
+  "id": "aw-arti-pics",
+  "title": "ARTI.PICS"
+ },
+ {
   "at": "2026-12-01T22:00:08.834Z",
   "type": "qc-hidden",
   "id": "gh-vistagrove86-cherry-studio-llm-local-ai",
@@ -568,35 +598,5 @@
   "type": "qc-hidden",
   "id": "gh-changelogopenid463-chattts-fp8",
   "title": "chattts-fp8"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-pebblelumen31-pinokio-local-ai",
-  "title": "pinokio-local-ai"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-mtls652-chatgpt-desktop-manager",
-  "title": "chatgpt-desktop-manager"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-erikbhat76-qwen-fp8",
-  "title": "qwen-fp8"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-terrance64-kling-ai-portable",
-  "title": "kling-ai-portable"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-covejuniper595-flux-local-ai",
-  "title": "flux-local-ai"
  }
 ]
