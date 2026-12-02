@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-02T21:35:48.244Z",
+  "type": "removed",
+  "id": "gh-nachalnikokk-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-12-02T21:35:48.244Z",
+  "type": "added",
+  "id": "gh-wrong-nebula-forma",
+  "title": "forma"
+ },
+ {
+  "at": "2026-12-02T21:35:48.244Z",
+  "type": "added",
+  "id": "gh-matheusmongarde-zapflow",
+  "title": "zapflow"
+ },
+ {
+  "at": "2026-12-02T21:35:48.244Z",
+  "type": "added",
+  "id": "gh-mocasus-unprompted",
+  "title": "unprompted"
+ },
+ {
   "at": "2026-12-01T23:50:37.307Z",
   "type": "removed",
   "id": "gh-nachalnikokk-manus-ai",
@@ -574,29 +598,5 @@
   "type": "added",
   "id": "gh-quietbig-image-line-sytrus",
   "title": "image-line-sytrus"
- },
- {
-  "at": "2026-11-30T08:52:17.382Z",
-  "type": "added",
-  "id": "gh-samlheath-ldsr-portable-x64",
-  "title": "ldsr-portable-x64"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-shepherdcypress-langflow-local-ai",
-  "title": "langflow-local-ai"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-gilding-chunk-flowframes-fp8",
-  "title": "flowframes-fp8"
- },
- {
-  "at": "2026-11-30T06:24:16.885Z",
-  "type": "qc-hidden",
-  "id": "gh-changelogopenid463-chattts-fp8",
-  "title": "chattts-fp8"
  }
 ]
