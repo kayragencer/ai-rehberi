@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-12-03T21:32:00.628Z",
+  "type": "added",
+  "id": "gh-privateinverter-comfyui",
+  "title": "ComfyUI"
+ },
+ {
+  "at": "2026-12-03T21:32:00.628Z",
+  "type": "added",
+  "id": "gh-zellige-ai-basinkv",
+  "title": "basinkv"
+ },
+ {
   "at": "2026-12-02T21:35:48.244Z",
   "type": "removed",
   "id": "gh-nachalnikokk-ai-manus",
@@ -586,17 +598,5 @@
   "type": "removed",
   "id": "gh-colonyproduction-ai-manus",
   "title": "ai--manus"
- },
- {
-  "at": "2026-11-30T10:29:58.338Z",
-  "type": "qc-hidden",
-  "id": "gh-quietbig-image-line-sytrus",
-  "title": "image-line-sytrus"
- },
- {
-  "at": "2026-11-30T10:29:58.338Z",
-  "type": "added",
-  "id": "gh-quietbig-image-line-sytrus",
-  "title": "image-line-sytrus"
  }
 ]
