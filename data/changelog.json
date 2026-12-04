@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-04T11:02:07.416Z",
+  "type": "added",
+  "id": "gh-beingmogutter-t3code-extended",
+  "title": "t3code-extended"
+ },
+ {
+  "at": "2026-12-04T11:02:07.416Z",
+  "type": "added",
+  "id": "gh-citychampionboutique-orca-community",
+  "title": "orca-community"
+ },
+ {
+  "at": "2026-12-04T11:02:07.416Z",
+  "type": "added",
+  "id": "gh-scarletdonorhovel-kiri-agent-extended",
+  "title": "kiri-agent-extended"
+ },
+ {
+  "at": "2026-12-04T11:02:07.416Z",
+  "type": "added",
+  "id": "gh-forcecarpenterhearth-freellmapi-hub",
+  "title": "freellmapi-hub"
+ },
+ {
   "at": "2026-12-03T21:32:00.628Z",
   "type": "added",
   "id": "gh-privateinverter-comfyui",
@@ -574,29 +598,5 @@
   "type": "qc-hidden",
   "id": "gh-spree-spree",
   "title": "spree"
- },
- {
-  "at": "2026-11-30T13:27:38.484Z",
-  "type": "qc-hidden",
-  "id": "gh-srinivas-chauhan-image-line-sakura",
-  "title": "image-line-sakura"
- },
- {
-  "at": "2026-11-30T13:27:38.484Z",
-  "type": "qc-hidden",
-  "id": "gh-simplexai-labs-polystrata",
-  "title": "PolyStrata"
- },
- {
-  "at": "2026-11-30T13:27:38.484Z",
-  "type": "added",
-  "id": "gh-srinivas-chauhan-image-line-sakura",
-  "title": "image-line-sakura"
- },
- {
-  "at": "2026-11-30T12:10:40.506Z",
-  "type": "removed",
-  "id": "gh-colonyproduction-ai-manus",
-  "title": "ai--manus"
  }
 ]
