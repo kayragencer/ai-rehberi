@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-12-04T19:42:32.129Z",
+  "type": "added",
+  "id": "gh-dualverse-ai-pocketrl",
+  "title": "pocketrl"
+ },
+ {
   "at": "2026-12-04T11:02:07.416Z",
   "type": "added",
   "id": "gh-beingmogutter-t3code-extended",
@@ -592,11 +598,5 @@
   "type": "added",
   "id": "gh-foley67-cherry-studio-llm-local-ai",
   "title": "cherry-studio-llm-local-ai"
- },
- {
-  "at": "2026-11-30T15:14:21.274Z",
-  "type": "qc-hidden",
-  "id": "gh-spree-spree",
-  "title": "spree"
  }
 ]
