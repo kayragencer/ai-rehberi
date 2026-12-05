@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-05T02:25:06.722Z",
+  "type": "qc-hidden",
+  "id": "gh-rinbayconra1977-mit-institute-free-ai-api",
+  "title": "mit-institute-free-ai-api"
+ },
+ {
+  "at": "2026-12-05T02:25:06.722Z",
+  "type": "added",
+  "id": "gh-okimesem1983-blender-ai-mcp-addon",
+  "title": "blender-ai-mcp-addon"
+ },
+ {
+  "at": "2026-12-05T02:25:06.722Z",
+  "type": "added",
+  "id": "gh-rinbayconra1977-mit-institute-free-ai-api",
+  "title": "mit-institute-free-ai-api"
+ },
+ {
   "at": "2026-12-04T19:42:32.129Z",
   "type": "added",
   "id": "gh-dualverse-ai-pocketrl",
@@ -580,23 +598,5 @@
   "type": "hidden",
   "id": "gh-fujc683-seedance-2-5-flash-free-tier",
   "title": "seedance-2-5-flash-free-tier"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-cheap-video-api",
-  "title": "cheap-video-api"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-seedance-2-5-flash-alternatives",
-  "title": "seedance-2-5-flash-alternatives"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "added",
-  "id": "gh-foley67-cherry-studio-llm-local-ai",
-  "title": "cherry-studio-llm-local-ai"
  }
 ]

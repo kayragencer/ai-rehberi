@@ -1,1 +1,1 @@
-{"translate":{"ok":23,"fail":0,"provider":"gtx","tried":{"gemini":3,"gtx":17},"lastError":"gemini: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in dem"}}
+{"translate":{"ok":21,"fail":0,"provider":"gemini","tried":{"gemini":4},"lastError":""}}
