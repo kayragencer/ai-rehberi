@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-05T11:50:26.413Z",
+  "type": "qc-hidden",
+  "id": "gh-outerspacee-free-ai-apis",
+  "title": "free-ai-apis"
+ },
+ {
+  "at": "2026-12-05T11:50:26.413Z",
+  "type": "qc-hidden",
+  "id": "gh-continuum-ai-corp-orca-ai-incident-archive",
+  "title": "Orca-AI-Incident-Archive"
+ },
+ {
+  "at": "2026-12-05T11:50:26.413Z",
+  "type": "qc-hidden",
+  "id": "gh-microsoft-skillopt",
+  "title": "SkillOpt"
+ },
+ {
+  "at": "2026-12-05T11:50:26.413Z",
+  "type": "restored",
+  "id": "gh-fathah-hermes-desktop",
+  "title": "hermes-desktop"
+ },
+ {
   "at": "2026-12-05T02:25:06.722Z",
   "type": "qc-hidden",
   "id": "gh-rinbayconra1977-mit-institute-free-ai-api",
@@ -574,29 +598,5 @@
   "type": "hidden",
   "id": "gh-fujc683-seedance-2-5-flash-api-proxy",
   "title": "seedance-2-5-flash-api-proxy"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-seedance-2-5-flash-api",
-  "title": "seedance-2-5-flash-api"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-seedance-2-5-flash-pricing",
-  "title": "seedance-2-5-flash-pricing"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-ai-video-api-gateway",
-  "title": "ai-video-api-gateway"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-seedance-2-5-flash-free-tier",
-  "title": "seedance-2-5-flash-free-tier"
  }
 ]
