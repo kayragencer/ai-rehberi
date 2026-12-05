@@ -1,5 +1,53 @@
 [
  {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "qc-hidden",
+  "id": "gh-nvlabs-nanorl",
+  "title": "nanorl"
+ },
+ {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "qc-hidden",
+  "id": "aw-llm-use-case-leaderboard",
+  "title": "LLM Use Case Leaderboard"
+ },
+ {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "added",
+  "id": "aw-llm-use-case-leaderboard",
+  "title": "LLM Use Case Leaderboard"
+ },
+ {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "added",
+  "id": "aw-jack-ai",
+  "title": "Jack AI"
+ },
+ {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "added",
+  "id": "gh-palash-alt-youtube-ai-video-editing-system",
+  "title": "youtube-ai-video-editing-system"
+ },
+ {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "added",
+  "id": "gh-ammarkassabli-ai-site-cloner",
+  "title": "ai-site-cloner"
+ },
+ {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "added",
+  "id": "gh-criptogus-juridico-open",
+  "title": "juridico-open"
+ },
+ {
+  "at": "2026-12-05T20:24:21.951Z",
+  "type": "added",
+  "id": "gh-nazribenla-jastxmarket",
+  "title": "jastxmarket"
+ },
+ {
   "at": "2026-12-05T11:50:26.413Z",
   "type": "qc-hidden",
   "id": "gh-outerspacee-free-ai-apis",
@@ -550,53 +598,5 @@
   "type": "added",
   "id": "ph-fastn",
   "title": "fastn"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-skillland",
-  "title": "Skillland"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-fere-ai-2-0",
-  "title": "Fere AI 2.0"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-voice-cursor",
-  "title": "Voice Cursor"
- },
- {
-  "at": "2026-11-30T20:09:33.418Z",
-  "type": "qc-hidden",
-  "id": "gh-wzc520pyfm-open-intelligent-ui",
-  "title": "open-intelligent-ui"
- },
- {
-  "at": "2026-11-30T20:09:33.418Z",
-  "type": "added",
-  "id": "gh-wzc520pyfm-open-intelligent-ui",
-  "title": "open-intelligent-ui"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "qc-hidden",
-  "id": "gh-foley67-cherry-studio-llm-local-ai",
-  "title": "cherry-studio-llm-local-ai"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-seedance-2-5-flash-reference-video",
-  "title": "seedance-2-5-flash-reference-video"
- },
- {
-  "at": "2026-11-30T18:17:37.057Z",
-  "type": "hidden",
-  "id": "gh-fujc683-seedance-2-5-flash-api-proxy",
-  "title": "seedance-2-5-flash-api-proxy"
  }
 ]
