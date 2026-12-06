@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-12-06T11:46:54.291Z",
+  "type": "qc-hidden",
+  "id": "gh-pi-in-go-pig",
+  "title": "PiG"
+ },
+ {
+  "at": "2026-12-06T11:46:54.291Z",
+  "type": "added",
+  "id": "gh-el4cteo-rust-blender-mcp",
+  "title": "rust-blender-mcp"
+ },
+ {
   "at": "2026-12-06T02:19:01.997Z",
   "type": "qc-hidden",
   "id": "gh-aaryan1524-visualize",
@@ -586,17 +598,5 @@
   "type": "added",
   "id": "gh-kowalczyk12-chatgpt-desktop-manager",
   "title": "chatgpt-desktop-manager"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "qc-hidden",
-  "id": "ph-fere-ai-2-0",
-  "title": "Fere AI 2.0"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-munito-ai",
-  "title": "Munito AI"
  }
 ]
