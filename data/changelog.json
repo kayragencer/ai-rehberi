@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-06T02:19:01.997Z",
+  "type": "qc-hidden",
+  "id": "gh-aaryan1524-visualize",
+  "title": "Visualize"
+ },
+ {
+  "at": "2026-12-06T02:19:01.997Z",
+  "type": "hidden",
+  "id": "gh-fcitx5-vinput-fcitx5-vinput",
+  "title": "fcitx5-vinput"
+ },
+ {
+  "at": "2026-12-06T02:19:01.997Z",
+  "type": "added",
+  "id": "aw-myvibe",
+  "title": "MyVibe"
+ },
+ {
+  "at": "2026-12-06T02:19:01.997Z",
+  "type": "added",
+  "id": "gh-ethanplusai-designtaste",
+  "title": "designtaste"
+ },
+ {
   "at": "2026-12-05T20:24:21.951Z",
   "type": "qc-hidden",
   "id": "gh-nvlabs-nanorl",
@@ -574,29 +598,5 @@
   "type": "added",
   "id": "ph-munito-ai",
   "title": "Munito AI"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-glm-5-4",
-  "title": "GLM-5.4"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-mai-cyber-2-flash",
-  "title": "MAI Cyber 2 Flash"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-aeosome",
-  "title": "AEOsome"
- },
- {
-  "at": "2026-11-30T20:55:17.643Z",
-  "type": "added",
-  "id": "ph-fastn",
-  "title": "fastn"
  }
 ]
