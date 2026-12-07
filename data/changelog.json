@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-07T13:11:39.679Z",
+  "type": "added",
+  "id": "gh-synvia-corp-open-higgsfield",
+  "title": "Open-Higgsfield"
+ },
+ {
+  "at": "2026-12-07T13:11:39.679Z",
+  "type": "added",
+  "id": "gh-nvlabs-nanolize",
+  "title": "nanolize"
+ },
+ {
+  "at": "2026-12-07T13:11:39.679Z",
+  "type": "added",
+  "id": "gh-liebridunin1973-meshmuse",
+  "title": "meshmuse"
+ },
+ {
   "at": "2026-12-07T02:30:16.962Z",
   "type": "qc-hidden",
   "id": "gh-d3xvn-pawn",
@@ -580,23 +598,5 @@
   "type": "added",
   "id": "ph-nullfar",
   "title": "nullfar"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-adctrl",
-  "title": "AdCtrl"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-opencrawl",
-  "title": "OpenCrawl"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-dekho-ui-models",
-  "title": "Dekho UI Models"
  }
 ]
