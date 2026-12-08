@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-08T02:57:08.210Z",
+  "type": "qc-hidden",
+  "id": "gh-nvlabs-nanolize",
+  "title": "nanolize"
+ },
+ {
+  "at": "2026-12-08T02:57:08.210Z",
+  "type": "qc-hidden",
+  "id": "gh-nodecode-ai-nodecode",
+  "title": "nodecode"
+ },
+ {
+  "at": "2026-12-08T02:57:08.210Z",
+  "type": "added",
+  "id": "gh-wrong-nebula-sculta",
+  "title": "sculta"
+ },
+ {
+  "at": "2026-12-08T02:57:08.210Z",
+  "type": "added",
+  "id": "gh-onuncapca1973-patchmind-free-api-for-blender",
+  "title": "patchmind-free-api-for-blender"
+ },
+ {
   "at": "2026-12-07T13:11:39.679Z",
   "type": "added",
   "id": "gh-synvia-corp-open-higgsfield",
@@ -574,29 +598,5 @@
   "type": "added",
   "id": "ph-nobody-knows-my-app",
   "title": "Nobody Knows My App"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-parallel-ai-for-google-ads",
-  "title": "Parallel AI for Google Ads"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-heydot",
-  "title": "HeyDot"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-rystic",
-  "title": "Rystic"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-nullfar",
-  "title": "nullfar"
  }
 ]
