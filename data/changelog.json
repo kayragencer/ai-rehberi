@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-12-08T14:17:00.489Z",
+  "type": "added",
+  "id": "gh-hi-harness-hi-harness",
+  "title": "hi-harness"
+ },
+ {
   "at": "2026-12-08T02:57:08.210Z",
   "type": "qc-hidden",
   "id": "gh-nvlabs-nanolize",
@@ -592,11 +598,5 @@
   "type": "added",
   "id": "aw-texturelab",
   "title": "TextureLab"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "ph-nobody-knows-my-app",
-  "title": "Nobody Knows My App"
  }
 ]
