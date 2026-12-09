@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-09T00:45:30.203Z",
+  "type": "qc-hidden",
+  "id": "gh-michaelrubloff-splat-walkthrough",
+  "title": "splat-walkthrough"
+ },
+ {
+  "at": "2026-12-09T00:45:30.203Z",
+  "type": "removed",
+  "id": "gh-lee88688-aider-composer",
+  "title": "aider-composer"
+ },
+ {
+  "at": "2026-12-09T00:45:30.203Z",
+  "type": "restored",
+  "id": "gh-trypear-pearai-master",
+  "title": "pearai-master"
+ },
+ {
+  "at": "2026-12-09T00:45:30.203Z",
+  "type": "added",
+  "id": "gh-michaelrubloff-splat-walkthrough",
+  "title": "splat-walkthrough"
+ },
+ {
   "at": "2026-12-08T14:17:00.489Z",
   "type": "added",
   "id": "gh-hi-harness-hi-harness",
@@ -574,29 +598,5 @@
   "type": "added",
   "id": "ph-adsgroom",
   "title": "AdsGroom"
- },
- {
-  "at": "2026-11-30T23:19:08.659Z",
-  "type": "added",
-  "id": "gh-igoraherne-spellcast3d",
-  "title": "Spellcast3d"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "qc-hidden",
-  "id": "gh-kowalczyk12-chatgpt-desktop-manager",
-  "title": "chatgpt-desktop-manager"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "qc-hidden",
-  "id": "ph-nullfar",
-  "title": "nullfar"
- },
- {
-  "at": "2026-11-30T22:04:55.135Z",
-  "type": "added",
-  "id": "aw-texturelab",
-  "title": "TextureLab"
  }
 ]
