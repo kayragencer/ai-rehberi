@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-10T19:36:28.829Z",
+  "type": "qc-hidden",
+  "id": "gh-tiger-ai-lab-longbanana",
+  "title": "LongBanana"
+ },
+ {
+  "at": "2026-12-10T19:36:28.829Z",
+  "type": "qc-hidden",
+  "id": "gh-tencent-hunyuan-movieroll",
+  "title": "MovieRoll"
+ },
+ {
+  "at": "2026-12-10T19:36:28.829Z",
+  "type": "added",
+  "id": "aw-infinity-ai",
+  "title": "Infinity AI"
+ },
+ {
+  "at": "2026-12-10T19:36:28.829Z",
+  "type": "added",
+  "id": "gh-danielsyn-safeai",
+  "title": "SAFEAI"
+ },
+ {
+  "at": "2026-12-10T19:36:28.829Z",
+  "type": "added",
+  "id": "gh-thinkoffapp-tensorfold-iphone",
+  "title": "tensorfold-iphone"
+ },
+ {
   "at": "2026-12-10T04:06:48.159Z",
   "type": "removed",
   "id": "gh-shadowdarkmr-ai-manus",
@@ -568,35 +598,5 @@
   "type": "qc-hidden",
   "id": "gh-shopnex-ai-shopnex",
   "title": "shopnex"
- },
- {
-  "at": "2026-12-01T09:48:26.595Z",
-  "type": "hidden",
-  "id": "aw-userpersona",
-  "title": "Userpersona"
- },
- {
-  "at": "2026-12-01T06:25:49.060Z",
-  "type": "hidden",
-  "id": "aw-bito-ai",
-  "title": "Bito AI"
- },
- {
-  "at": "2026-12-01T06:25:49.060Z",
-  "type": "added",
-  "id": "gh-sherwinvishesh-clara",
-  "title": "clara"
- },
- {
-  "at": "2026-12-01T06:25:49.060Z",
-  "type": "added",
-  "id": "gh-oathbreaker-ai-oathburn",
-  "title": "oathburn"
- },
- {
-  "at": "2026-11-30T23:19:08.659Z",
-  "type": "qc-hidden",
-  "id": "ph-bobble-do",
-  "title": "Bobble.do"
  }
 ]
