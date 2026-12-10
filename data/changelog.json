@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-12-10T04:06:48.159Z",
+  "type": "removed",
+  "id": "gh-shadowdarkmr-ai-manus",
+  "title": "ai--manus"
+ },
+ {
+  "at": "2026-12-10T04:06:48.159Z",
+  "type": "added",
+  "id": "gh-fiendpelicanmarch-ollamadesktop",
+  "title": "OllamaDesktop"
+ },
+ {
   "at": "2026-12-09T12:43:15.789Z",
   "type": "qc-hidden",
   "id": "gh-fabrikt-io-fabrikt",
@@ -586,17 +598,5 @@
   "type": "qc-hidden",
   "id": "ph-bobble-do",
   "title": "Bobble.do"
- },
- {
-  "at": "2026-11-30T23:19:08.659Z",
-  "type": "hidden",
-  "id": "aw-coolgiftideas",
-  "title": "CoolGiftIdeas"
- },
- {
-  "at": "2026-11-30T23:19:08.659Z",
-  "type": "added",
-  "id": "aw-1case",
-  "title": "1Case"
  }
 ]
