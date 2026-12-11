@@ -1,5 +1,41 @@
 [
  {
+  "at": "2026-12-11T10:11:55.603Z",
+  "type": "qc-hidden",
+  "id": "gh-warpdotdev-open-factory-spec",
+  "title": "open-factory-spec"
+ },
+ {
+  "at": "2026-12-11T10:11:55.603Z",
+  "type": "qc-hidden",
+  "id": "gh-arman-bd-guppylm",
+  "title": "guppylm"
+ },
+ {
+  "at": "2026-12-11T10:11:55.603Z",
+  "type": "added",
+  "id": "gh-therandomsecurityguy-aperture",
+  "title": "aperture"
+ },
+ {
+  "at": "2026-12-11T10:11:55.603Z",
+  "type": "added",
+  "id": "gh-warpdotdev-open-factory-spec",
+  "title": "open-factory-spec"
+ },
+ {
+  "at": "2026-12-11T10:11:55.603Z",
+  "type": "added",
+  "id": "gh-connectchats-connectchats",
+  "title": "ConnectChats"
+ },
+ {
+  "at": "2026-12-11T10:11:55.603Z",
+  "type": "added",
+  "id": "gh-51bodila-all-uncensored-ai",
+  "title": "all-uncensored-ai"
+ },
+ {
   "at": "2026-12-10T19:36:28.829Z",
   "type": "qc-hidden",
   "id": "gh-tiger-ai-lab-longbanana",
@@ -562,41 +598,5 @@
   "type": "added",
   "id": "gh-bekov001-dsh-android",
   "title": "dsh-android"
- },
- {
-  "at": "2026-12-01T15:20:30.784Z",
-  "type": "qc-hidden",
-  "id": "aw-aispect",
-  "title": "Aispect"
- },
- {
-  "at": "2026-12-01T15:20:30.784Z",
-  "type": "added",
-  "id": "aw-aispect",
-  "title": "Aispect"
- },
- {
-  "at": "2026-12-01T15:20:30.784Z",
-  "type": "added",
-  "id": "gh-matheusmongarde-central",
-  "title": "central"
- },
- {
-  "at": "2026-12-01T12:21:30.774Z",
-  "type": "qc-hidden",
-  "id": "gh-alexturkey-videoturko",
-  "title": "VideoTurko"
- },
- {
-  "at": "2026-12-01T12:21:30.774Z",
-  "type": "added",
-  "id": "gh-meka-im-google-trends-for-agent",
-  "title": "google-trends-for-agent"
- },
- {
-  "at": "2026-12-01T09:48:26.595Z",
-  "type": "qc-hidden",
-  "id": "gh-shopnex-ai-shopnex",
-  "title": "shopnex"
  }
 ]
