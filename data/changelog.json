@@ -1,5 +1,17 @@
 [
  {
+  "at": "2026-12-12T03:19:30.796Z",
+  "type": "removed",
+  "id": "gh-nixopus-nixopus",
+  "title": "nixopus"
+ },
+ {
+  "at": "2026-12-12T03:19:30.796Z",
+  "type": "added",
+  "id": "gh-manmay01-bug-local-llm-chat-ui",
+  "title": "local-llm-chat-ui"
+ },
+ {
   "at": "2026-12-11T10:11:55.603Z",
   "type": "qc-hidden",
   "id": "gh-warpdotdev-open-factory-spec",
@@ -586,17 +598,5 @@
   "type": "added",
   "id": "gh-shifulegend-claude-ready",
   "title": "claude-ready"
- },
- {
-  "at": "2026-12-01T20:05:23.842Z",
-  "type": "added",
-  "id": "gh-nagisanzenin-nonhuman",
-  "title": "nonhuman"
- },
- {
-  "at": "2026-12-01T18:03:06.791Z",
-  "type": "added",
-  "id": "gh-bekov001-dsh-android",
-  "title": "dsh-android"
  }
 ]
